@@ -1,0 +1,8 @@
+{
+  "name": "Симулятор тривог v1.1",
+  "description": "Інтерактивна 3D-гра зі стратегічною картою, польотами флоту апаратів, двоповерховими інтер'єрами, ареною руйнувань та довідником техніки.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

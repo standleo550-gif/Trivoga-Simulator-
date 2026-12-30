@@ -1,0 +1,4 @@
+Audio assets bundled from Wikimedia Commons:
+- nature_breeze.ogg : "Gentle breeze and birds singing.ogg" — Public Domain
+- wind.ogg          : "Howling wind.ogg" — CC0 (Public Domain Dedication)
+- rain.mp3          : "Bourne woods rain 2020-05-10 0804.mp3" — CC BY-SA 4.0
